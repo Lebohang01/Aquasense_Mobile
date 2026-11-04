@@ -80,7 +80,9 @@ function NodeCard({ node, onPress, refreshTick }) {
             </View>
           )}
         </View>
-        <Text style={s.chevron}>{isExpanded ? '▲' : '▼'}</Text>
+        <View style={s.chevronBtn}>
+          <Text style={s.chevronTxt}>{isExpanded ? '▲' : '▼'}</Text>
+        </View>
       </TouchableOpacity>
 
       {isExpanded && (
@@ -300,7 +302,9 @@ export default function DashboardScreen() {
         <View style={{ paddingHorizontal: 14, marginTop: 14 }}>
           <TouchableOpacity style={s.sectionHeader} onPress={() => setShowInsights(!showInsights)}>
             <Text style={s.sectionTitle}>AI Insights</Text>
-            <Text style={s.sectionChevron}>{showInsights ? '▲' : '▼'}</Text>
+            <View style={s.chevronBtn}>
+              <Text style={s.chevronTxt}>{showInsights ? '▲' : '▼'}</Text>
+            </View>
           </TouchableOpacity>
           {showInsights && (
             <View style={{ gap: 12, marginTop: 8 }}>
@@ -389,7 +393,8 @@ const s = StyleSheet.create({
 
   sectionHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 4 },
   sectionTitle:  { fontSize: 13, fontWeight: '700', color: C.text0 },
-  sectionChevron:{ fontSize: 11, color: C.text2 },
+  chevronBtn: { width: 28, height: 28, borderRadius: 14, backgroundColor: 'rgba(15,160,223,0.12)', borderWidth: 1, borderColor: 'rgba(15,160,223,0.35)', alignItems: 'center', justifyContent: 'center', marginLeft: 4 },
+  chevronTxt: { fontSize: 11, fontWeight: '700', color: C.blue },
 
   chipsWrap:    { paddingVertical: 8 },
   chip:         { paddingHorizontal: 12, paddingVertical: 5, borderRadius: 20, backgroundColor: C.bg3, borderWidth: 1, borderColor: C.border },
@@ -406,7 +411,6 @@ const s = StyleSheet.create({
   nodeBody:   { paddingHorizontal: 14, paddingBottom: 14 },
   nodeName:   { fontSize: 14, fontWeight: '700', color: C.text0 },
   nodeCampus: { fontSize: 11, color: C.text2, marginTop: 2 },
-  chevron:    { fontSize: 10, color: C.text2, marginLeft: 2 },
   onlinePill: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 20 },
   onlineDot:  { width: 5, height: 5, borderRadius: 3 },
   onlineTxt:  { fontSize: 10, fontWeight: '600' },
