@@ -6,37 +6,37 @@ import { C } from '@/lib/theme';
 
 const SECTIONS = [
   {
-    title: '1. What AquaSense UJ Is',
-    body: 'AquaSense UJ is a water quality monitoring tool for the University of Johannesburg, built by students as an academic project. It displays readings from IoT sensors and/or test data at campus water points, checked against the SANS 241:2015 South African drinking water standard.',
-  },
+   title: '1. Purpose of AquaSense UJ',
+       body: 'AquaSense UJ is a water-quality monitoring tool developed by students as an academic project for the University of Johannesburg (UJ). It provides water-quality information from IoT sensors and/or test data at campus water points, assessed against the applicable requirements of the SANS 241:2015 South African drinking water standard. The information is provided for educational and awareness purposes.',
+     },
   {
-    title: '2. Not an Official Health Service',
-    body: 'AquaSense UJ is informational only. It is not an official UJ facilities system, not a substitute for official municipal or university water safety communications, and not a medical or emergency service. If you have a genuine health concern about water quality, contact UJ Facilities Management or relevant health authorities directly — do not rely solely on this app.',
-  },
+    title: '2. Water Safety and Limitations',
+        body: 'AquaSense UJ is an informational tool. It is not an official UJ Facilities Management system, a medical service, or an emergency service. Do not use the website or app as the sole basis for deciding whether water is safe to drink. Follow official University of Johannesburg and relevant authority communications, and seek certified laboratory testing where necessary. For genuine water-quality or health concerns, contact UJ Facilities Management or the relevant authorities directly.',
+      },
   {
-    title: '3. Data Accuracy',
-    body: 'Readings may be delayed, incomplete, affected by sensor malfunction, or (during development/testing) simulated rather than live. We make reasonable efforts to keep data accurate but do not guarantee it. SAFE/CAUTION/UNSAFE statuses reflect the last received reading only, which may not reflect current real-time conditions.',
-  },
+    itle: '3. Data Accuracy and Statuses',
+        body: 'Readings may be delayed, incomplete, affected by sensor malfunction, or simulated rather than live during development and testing. Reasonable efforts are made to present useful information, but accuracy and uninterrupted availability are not guaranteed. SAFE, CAUTION and UNSAFE statuses reflect the available reading and the applicable assessment rules at the time of processing. A displayed status may not represent current conditions and is not a guarantee of drinking-water safety.',
+      },
   {
-    title: '4. Your Account',
-    body: 'Sign-up is intended for UJ students using a valid UJ student email. You are responsible for keeping your login credentials secure and for all activity under your account. You must be truthful when submitting water quality reports or community verification votes — submitting false reports may result in account suspension.',
-  },
+    ttitle: '4. Accounts and Responsible Use',
+         body: 'Account registration is intended for UJ students using a valid UJ student email, where registration is enabled. Users are responsible for protecting their login credentials and for activity carried out under their accounts. Users must provide truthful information when submitting water-quality reports or community verification votes. Misuse, unauthorised access, interference with monitoring systems, misleading submissions, harassment, spam or abuse may result in restricted access or account suspension.',
+       },
   {
-    title: '5. What We Collect',
-    body: 'We store your email, campus preference, and app usage data needed to run core features: check-ins, community verification votes, points/streaks, and (if enabled) a push notification token for alerts. If you use the AI assistant, your questions and relevant live sensor data are sent to Groq, a third-party AI provider, to generate a response — do not include sensitive personal information in AI chat messages.',
-  },
+   title: '5. Data Collection and Privacy',
+       body: 'AquaSense UJ may process information needed to operate its features, including email addresses, campus preferences, app usage data, check-ins, community verification votes, points, streaks and, where enabled, push-notification tokens. If the AI assistant is used, questions and relevant live sensor data may be sent to Groq, a third-party AI provider, to generate responses. Do not submit unnecessary sensitive personal information, particularly in AI chats or public content. Personal information should be handled in accordance with applicable privacy requirements and the project’s applicable privacy practices.',
+     },
   {
-    title: '6. Community Features',
-    body: 'Posts, comments, and direct messages in the Community section are visible to other users as described in-app. Be respectful — harassment, spam, or abuse of other users may result in account suspension. Do not share sensitive personal information in public posts.',
-  },
+     title: '6. Community Features',
+        body: 'Community posts, comments and direct messages may be visible to other users according to the visibility and functionality provided in the app. Users should treat one another respectfully and must not use community features for harassment, spam, abuse or misleading information. Do not share sensitive personal information in public posts. Misuse may result in account suspension or restricted access.',
+      },
   {
-    title: '7. Changes to These Terms',
-    body: 'These terms may be updated as the app develops. Continued use of the app after an update constitutes acceptance of the revised terms.',
-  },
+     title: '7. Availability and Changes to These Terms',
+        body: 'Features, monitoring data, readings, maps, alerts and AI-generated explanations may change, be delayed or become temporarily unavailable. AquaSense UJ may update these terms as the academic project develops. Users should review the latest version when notified of changes. Continued use after updated terms take effect indicates acceptance where permitted by applicable law.',
+      },
   {
-    title: '8. Contact',
-    body: 'Questions about these terms or the app can be directed to the development team through the university project channel this app was submitted under.',
-  },
+   title: '8. Contact',
+       body: 'Questions about these terms, the application or its monitoring information should be directed to the development team through the University of Johannesburg project channel under which AquaSense UJ was submitted.',
+     },
 ];
 
 export default function TermsScreen() {
