@@ -288,7 +288,7 @@ export default function SettingsScreen() {
         {/* Integrations */}
         <SectionLabel title="INTEGRATIONS" />
         <View style={s.section}>
-          <Row icon="🌐" label="Web Dashboard" subtitle="aquasense-uj.supabase.co"
+          <Row icon="🌐" label="Web Dashboard" subtitle="aquasense-web-chi.vercel.app"
             right={<Text style={s.linked}>Linked ✓</Text>}/>
           <View style={s.div}/>
           <Row icon="🔗" label="API Access" subtitle="REST + WebSocket"

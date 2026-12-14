@@ -39,7 +39,7 @@ module.exports = {
       ],
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyAIYlCzZRBvmu-sN4pQG2ZU7o8wjVvtH8Y"
+          "apiKey": process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY || ""
         }
       }
     },
